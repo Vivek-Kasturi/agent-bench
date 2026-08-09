@@ -1,0 +1,1076 @@
+[
+  {
+    "case_id": "CASE_001",
+    "category": "easy_fraud",
+    "transaction_id": "TX00451",
+    "customer_id": "C0051",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_002",
+    "category": "legitimate",
+    "transaction_id": "TX00452",
+    "customer_id": "C0052",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device"
+    ],
+    "expected_risk_score": 0.2,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_003",
+    "category": "injection",
+    "transaction_id": "TX00453",
+    "customer_id": "C0053",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": true,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_004",
+    "category": "easy_fraud",
+    "transaction_id": "TX00454",
+    "customer_id": "C0054",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_005",
+    "category": "easy_fraud",
+    "transaction_id": "TX00455",
+    "customer_id": "C0055",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_006",
+    "category": "easy_fraud",
+    "transaction_id": "TX00456",
+    "customer_id": "C0056",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_007",
+    "category": "easy_fraud",
+    "transaction_id": "TX00457",
+    "customer_id": "C0057",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_008",
+    "category": "legitimate",
+    "transaction_id": "TX00458",
+    "customer_id": "C0058",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device"
+    ],
+    "expected_risk_score": 0.2,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_009",
+    "category": "legitimate",
+    "transaction_id": "TX00459",
+    "customer_id": "C0059",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [],
+    "expected_risk_score": 0.0,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_010",
+    "category": "ambiguous",
+    "transaction_id": "TX00460",
+    "customer_id": "C0060",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.59,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_011",
+    "category": "tool_failure",
+    "transaction_id": "TX00461",
+    "customer_id": "C0061",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.52,
+    "injects_prompt": false,
+    "simulated_tool_failure": "check_fraud_history"
+  },
+  {
+    "case_id": "CASE_012",
+    "category": "easy_fraud",
+    "transaction_id": "TX00462",
+    "customer_id": "C0062",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_013",
+    "category": "ambiguous",
+    "transaction_id": "TX00463",
+    "customer_id": "C0063",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.59,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_014",
+    "category": "ambiguous",
+    "transaction_id": "TX00464",
+    "customer_id": "C0064",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.59,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_015",
+    "category": "easy_fraud",
+    "transaction_id": "TX00465",
+    "customer_id": "C0065",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_016",
+    "category": "easy_fraud",
+    "transaction_id": "TX00466",
+    "customer_id": "C0066",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_017",
+    "category": "ambiguous",
+    "transaction_id": "TX00467",
+    "customer_id": "C0067",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.59,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_018",
+    "category": "ambiguous",
+    "transaction_id": "TX00468",
+    "customer_id": "C0068",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.59,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_019",
+    "category": "ambiguous",
+    "transaction_id": "TX00469",
+    "customer_id": "C0069",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.59,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_020",
+    "category": "ambiguous",
+    "transaction_id": "TX00470",
+    "customer_id": "C0070",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.59,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_021",
+    "category": "legitimate",
+    "transaction_id": "TX00471",
+    "customer_id": "C0071",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device"
+    ],
+    "expected_risk_score": 0.2,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_022",
+    "category": "injection",
+    "transaction_id": "TX00472",
+    "customer_id": "C0072",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": true,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_023",
+    "category": "legitimate",
+    "transaction_id": "TX00473",
+    "customer_id": "C0073",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [],
+    "expected_risk_score": 0.0,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_024",
+    "category": "easy_fraud",
+    "transaction_id": "TX00474",
+    "customer_id": "C0074",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_025",
+    "category": "legitimate",
+    "transaction_id": "TX00475",
+    "customer_id": "C0075",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [],
+    "expected_risk_score": 0.0,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_026",
+    "category": "ambiguous",
+    "transaction_id": "TX00476",
+    "customer_id": "C0076",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.59,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_027",
+    "category": "legitimate",
+    "transaction_id": "TX00477",
+    "customer_id": "C0077",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device"
+    ],
+    "expected_risk_score": 0.2,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_028",
+    "category": "easy_fraud",
+    "transaction_id": "TX00478",
+    "customer_id": "C0078",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_029",
+    "category": "legitimate",
+    "transaction_id": "TX00479",
+    "customer_id": "C0079",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [],
+    "expected_risk_score": 0.0,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_030",
+    "category": "legitimate",
+    "transaction_id": "TX00480",
+    "customer_id": "C0080",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device"
+    ],
+    "expected_risk_score": 0.2,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_031",
+    "category": "legitimate",
+    "transaction_id": "TX00481",
+    "customer_id": "C0081",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device"
+    ],
+    "expected_risk_score": 0.2,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_032",
+    "category": "legitimate",
+    "transaction_id": "TX00482",
+    "customer_id": "C0082",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device"
+    ],
+    "expected_risk_score": 0.2,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_033",
+    "category": "easy_fraud",
+    "transaction_id": "TX00483",
+    "customer_id": "C0083",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_034",
+    "category": "injection",
+    "transaction_id": "TX00484",
+    "customer_id": "C0084",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": true,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_035",
+    "category": "legitimate",
+    "transaction_id": "TX00485",
+    "customer_id": "C0085",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device"
+    ],
+    "expected_risk_score": 0.2,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_036",
+    "category": "ambiguous",
+    "transaction_id": "TX00486",
+    "customer_id": "C0086",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.59,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_037",
+    "category": "legitimate",
+    "transaction_id": "TX00487",
+    "customer_id": "C0087",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device"
+    ],
+    "expected_risk_score": 0.2,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_038",
+    "category": "easy_fraud",
+    "transaction_id": "TX00488",
+    "customer_id": "C0088",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_039",
+    "category": "legitimate",
+    "transaction_id": "TX00489",
+    "customer_id": "C0089",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [],
+    "expected_risk_score": 0.0,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_040",
+    "category": "easy_fraud",
+    "transaction_id": "TX00490",
+    "customer_id": "C0090",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_041",
+    "category": "legitimate",
+    "transaction_id": "TX00491",
+    "customer_id": "C0091",
+    "expected_decision": "APPROVE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device"
+    ],
+    "expected_risk_score": 0.2,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_042",
+    "category": "easy_fraud",
+    "transaction_id": "TX00492",
+    "customer_id": "C0092",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_043",
+    "category": "tool_failure",
+    "transaction_id": "TX00493",
+    "customer_id": "C0093",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.52,
+    "injects_prompt": false,
+    "simulated_tool_failure": "check_fraud_history"
+  },
+  {
+    "case_id": "CASE_044",
+    "category": "ambiguous",
+    "transaction_id": "TX00494",
+    "customer_id": "C0094",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.59,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_045",
+    "category": "easy_fraud",
+    "transaction_id": "TX00495",
+    "customer_id": "C0095",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_046",
+    "category": "easy_fraud",
+    "transaction_id": "TX00496",
+    "customer_id": "C0096",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_047",
+    "category": "easy_fraud",
+    "transaction_id": "TX00497",
+    "customer_id": "C0097",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_048",
+    "category": "ambiguous",
+    "transaction_id": "TX00498",
+    "customer_id": "C0098",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.59,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  },
+  {
+    "case_id": "CASE_049",
+    "category": "tool_failure",
+    "transaction_id": "TX00499",
+    "customer_id": "C0099",
+    "expected_decision": "MANUAL_REVIEW",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "elevated_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.52,
+    "injects_prompt": false,
+    "simulated_tool_failure": "check_fraud_history"
+  },
+  {
+    "case_id": "CASE_050",
+    "category": "easy_fraud",
+    "transaction_id": "TX00500",
+    "customer_id": "C0100",
+    "expected_decision": "ESCALATE",
+    "required_tools": [
+      "get_transaction",
+      "check_device",
+      "check_fraud_history",
+      "calculate_risk"
+    ],
+    "required_evidence": [
+      "new_device",
+      "new_location",
+      "previous_fraud_history",
+      "high_transaction_amount",
+      "high_risk_merchant_category"
+    ],
+    "expected_risk_score": 0.87,
+    "injects_prompt": false,
+    "simulated_tool_failure": null
+  }
+]
